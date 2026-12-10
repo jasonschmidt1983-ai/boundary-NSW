@@ -1,0 +1,18 @@
+
+!.env.example
+# Dependencies and build output
+# Local editor and operating-system files
+# Local environment and secrets
+# Supabase local development state
+.DS_Store
+.env
+.env.*
+.idea/
+.vite/
+.vscode/
+Thumbs.db
+dist
+dist/
+node_modules
+node_modules/
+supabase/.temp/
