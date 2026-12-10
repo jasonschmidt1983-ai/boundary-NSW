@@ -109,7 +109,7 @@ Deno.serve(async (req) => {
       return json({ error: "That role cannot be assigned through an invitation." }, 400);
     }
 
-    const redirectTo = "https://jasonschmidt1983-ai.github.io/boundary-nsw/";
+    const redirectTo = "https://jasonschmidt1983-ai.github.io/boundary-NSW/";
     const { data: invited, error: inviteError } = await admin.auth.admin.inviteUserByEmail(email, {
       data: { display_name: displayName, workspace_id: workspaceId },
       redirectTo,

@@ -17,7 +17,7 @@ const cors = {
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { ...cors, "Content-Type": "application/json" } });
 
-const APP_URL = "https://jasonschmidt1983-ai.github.io/boundary-nsw/";
+const APP_URL = "https://jasonschmidt1983-ai.github.io/boundary-NSW/";
 const MANAGERS = ["admin", "manager"];
 const TZ = "Australia/Sydney"; // Canberra time
 

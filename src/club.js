@@ -13,7 +13,7 @@ export const club = {
   // Two letters shown in the round team badge.
   initials: env.VITE_CLUB_INITIALS || 'BC',
   // Public address of this app, used in calendar entries.
-  appUrl: env.VITE_APP_URL || 'https://jasonschmidt1983-ai.github.io/boundary-nsw/',
+  appUrl: env.VITE_APP_URL || 'https://jasonschmidt1983-ai.github.io/boundary-NSW/',
 };
 
 export const clubPossessive = /s$/i.test(name) ? `${name}'` : `${name}'s`;

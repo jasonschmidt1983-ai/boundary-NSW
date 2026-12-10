@@ -31,7 +31,7 @@ Run these steps once for the Blind Cricket NSW Supabase project. After running `
    - `VITE_SUPABASE_URL` = your Supabase Project URL
    - `VITE_SUPABASE_ANON_KEY` = the publishable/anon public key
 5. In Supabase **Authentication → URL Configuration**, add the deployed site URL to the allowed redirect URLs:
-   `https://jasonschmidt1983-ai.github.io/boundary-nsw/`
+   `https://jasonschmidt1983-ai.github.io/boundary-NSW/`
 6. In Supabase **Authentication → Providers**, keep Email enabled. Disable public sign-ups if the setting is available; Boundary is invitation-only. Configure an SMTP provider in Supabase for reliable invitation delivery.
 7. In Supabase **Authentication → Users**, invite your own account by email. Copy the new user's UUID.
 8. In Supabase SQL Editor, add the first administrator membership (replace the UUID and email/name as appropriate):
@@ -99,7 +99,7 @@ Requires Node.js 20 or later.
 
 GitHub Pages serves the static website. Supabase provides authentication, database, row-level security and realtime events. The intended site address is:
 
-https://jasonschmidt1983-ai.github.io/boundary-nsw/
+https://jasonschmidt1983-ai.github.io/boundary-NSW/
 
 ## Before operational use
 
