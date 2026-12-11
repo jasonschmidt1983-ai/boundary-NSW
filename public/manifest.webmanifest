@@ -1,6 +1,6 @@
 {
-  "name": "Boundary NSW",
-  "short_name": "Boundary",
+  "name": "Blind Cricket NSW on Boundary",
+  "short_name": "Boundary NSW",
   "description": "Blind Cricket NSW team coordination, tournament planning and game-day information.",
   "start_url": "./",
   "scope": "./",

@@ -14,6 +14,10 @@ export const club = {
   initials: env.VITE_CLUB_INITIALS || 'BC',
   // Public address of this app, used in calendar entries.
   appUrl: env.VITE_APP_URL || 'https://jasonschmidt1983-ai.github.io/boundary-NSW/',
+  // Club logo files in public/brands/ (full logo with words, and the mark on its own).
+  // Leave empty until the club supplies them; the app then shows the club name instead.
+  logo: env.VITE_CLUB_LOGO || '',
+  shield: env.VITE_CLUB_SHIELD || '',
 };
 
 export const clubPossessive = /s$/i.test(name) ? `${name}'` : `${name}'s`;
