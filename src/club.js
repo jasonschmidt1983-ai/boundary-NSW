@@ -16,8 +16,8 @@ export const club = {
   appUrl: env.VITE_APP_URL || 'https://jasonschmidt1983-ai.github.io/boundary-NSW/',
   // Club logo files in public/brands/ (full logo with words, and the mark on its own).
   // Leave empty until the club supplies them; the app then shows the club name instead.
-  logo: env.VITE_CLUB_LOGO || '',
-  shield: env.VITE_CLUB_SHIELD || '',
+  logo: env.VITE_CLUB_LOGO || 'brands/nsw/logo.png',
+  shield: env.VITE_CLUB_SHIELD || 'brands/nsw/shield.png',
 };
 
 export const clubPossessive = /s$/i.test(name) ? `${name}'` : `${name}'s`;

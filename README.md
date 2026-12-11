@@ -18,7 +18,7 @@ Not live yet. The app builds and the demo preview works (`?preview=1`). Still to
 
 `src/club.js` holds the club name, short name (used in fixture labels), badge initials, workspace ID and app address. The workspace ID must match the row created by `supabase/schema.sql`.
 
-Club logo: until Blind Cricket NSW supplies its logo, the app shows the club name with "on Boundary" underneath. When the logo arrives, put the full logo at `public/brands/nsw/logo.png` and the mark on its own (no words) at `public/brands/nsw/shield.png`, set `logo: 'brands/nsw/logo.png'` and `shield: 'brands/nsw/shield.png'` in `src/club.js`, and replace the Home Screen icons in `public/` (`icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `apple-touch-icon.png`) with versions of the mark.
+Club logo: the current NSW logo files were cut from a small screenshot and are low resolution. When Blind Cricket NSW supplies an original (ideally 1000px or larger, or SVG), put the full logo at `public/brands/nsw/logo.png` and the mark on its own (no words) at `public/brands/nsw/shield.png`, set `logo: 'brands/nsw/logo.png'` and `shield: 'brands/nsw/shield.png'` in `src/club.js`, and replace the Home Screen icons in `public/` (`icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `apple-touch-icon.png`) with versions of the mark.
 
 There is no fallback database: the app only connects to the Supabase project named in `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`.
 
